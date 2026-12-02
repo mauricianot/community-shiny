@@ -1,0 +1,29 @@
+<h2 class="intro-title">PLANNING RESSOURCES COMMUNAUTAIRE</h2>
+
+<p class="intro-p">
+Cette application a été développée conjointement par <a href="https://www.ird.fr/" target="_blank" class="custom-link">IRD</a> et par <a href="https://www.pivotworks.org/" target="_blank" class="custom-link">PIVOT</a>  dans le cadre du projet « SMALLER : Surveillance et contrôle du paludisme au niveau local à l'aide de plates-formes e-santé » (Agence nationale de la recherche) pour améliorer la mise en œuvre des programmes communautaires dans le district d’Ifanadiana. Elle est basée sur des algorithmes d’optimisation géographique, et une cartographie participative de plus de 100,000 bâtiments connectés par un réseau de 20,000km de chemins dans le district d'Ifanadiana, réalisée sur OpenStreetMap en 2018/2019 en collaboration avec le groupe Humanitarian <a href="https://www.openstreetmap.org/" target="_blank" class="custom-link">OpenStreetMap</a> Team (<a href="https://www.hotosm.org/" target="_blank" class="custom-link">HOT</a>). Elle permet d’estimer en avance les ressources nécessaires et planifier les itinéraires optimaux pour mettre en place des activités communautaires nécessitant des visites porte à porte, comme lors des campagnes de distribution de masse ou des programmes de soins proactifs. Ces plannings peuvent être sauvegardés en format PDF, GPX et CSV pour une utilisation ultérieure lors des missions sur le terrain. Plus d’information sur la cartographie est disponible sur <a href="https://ij-healthgeographics.biomedcentral.com/articles/10.1186/s12942-020-00220-6" target="_blank" class="custom-link">Ihantamalala FA et al. (2020).</a>, et des explications détaillées sur l’algorithme utilisé, les analyses, et les résultats présentés dans cet outil sont disponibles sur Randriamihaja et al. (2024)  
+
+Les fonctionnalités disponibles dans cette application sont les suivantes :
+<span>
+     <b>Recensements et campagnes de distribution de masse : </b> permet de guider la planification et la mise en œuvre d’interventions qui nécessitent de visiter tous les bâtiments d’une zone d’intervention donnée, comme lors des recensements et des campagnes de distribution de masse (ex : distribution des moustiquaires, de chemoprophylaxis, campagnes de vaccinations, etc.). Cette fonctionnalité donne des informations précises et détaillées pour chaque Fokontany sur le nombre de personnes-jours nécessaires pour leur réalisation, et fournit les itinéraires optimaux et les bâtiments à visiter par chaque équipe par jour. Il est possible de simuler plusieurs situations en ajustant les paramètres selon les besoins spécifiques de la campagne ou les hypothèses des équipes opérationnelles, en variant le nombre de personnel disponible à affecter par Fokontany, le pourcentage des bâtiments habités, ainsi que le temps de visite pour chaque type bâtiment (habité ou inhabité).
+
+     <b>Prise en charge à domicile (soins communautaires proactifs) : </b> permet de guider la planification et la mise en œuvre d’interventions qui nécessitent de visiter seuls les ménages habités d’une zone d’intervention donnée, comme lors des programmes de santé communautaire proactifs. Cette fonctionnalité donne des informations précises et détaillées pour chaque Fokontany sur le nombre de personnes-jours nécessaires pour leur réalisation, et fournit les itinéraires optimaux et les ménages à visiter par chaque agent communautaire par jour. Il est possible de simuler plusieurs situations en ajustant les paramètres selon les besoins spécifiques du programme ou les hypothèses des équipes opérationnelles, en variant le nombre de visites à faire par mois, le pourcentage des ménages habités, et la durée des visites chez les ménages en fonction de s’ils ont des patients malades ou pas. La distribution de ménages habités et inhabités par défaut est faite au hasard pour permettre l’estimation de ressources en avance ; suite à un recensement de la zone, cette distribution peut être modifiée avec les données obtenus sur le terrain afin de fournir les vrais itinéraires optimaux à prendre par les agents communautaires.
+
+     <b>Visites à domicile personnalisées : </b> permet de guider la planification et la mise en œuvre de diverses activités qui nécessitent de visiter porte à porte un sous-ensemble précis de ménages (ex: missions sur le terrain, investigations épidémiques, suivi des patients, etc.), en précisant les ménages à visiter dans l’application. Cette fonctionnalité fournit des informations précises sur les itinéraires optimaux à emprunter en fonction des endroits précis à visiter porte à porte.
+</span>
+</p>
+<br>
+<!-- Images section -->
+<div class="image-row">
+  <img src="img/census.png" class="footer-image" />
+  <img src="img/proccm.png" class="footer-image" />
+  <img src="img/img_apropos3.png" class="footer-image" />
+</div>
+
+<!-- Icons section -->
+<div class="icon-row">
+  <img src="img/logoPivot.png" class="footer-icon" />
+  <img src="img/logoIRD.png" class="footer-icon" />
+</div>
+<br><br>
+

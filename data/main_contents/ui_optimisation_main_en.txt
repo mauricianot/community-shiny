@@ -1,0 +1,28 @@
+<h2 class="intro-title">Access to Community Sites</h2>
+
+<p class="intro-p">This application was developed jointly by <a href="https://www.ird.fr/" target="_blank" class="custom-link">IRD</a> and the <a href="https://www.pivotworks.org/" target="_blank" class="custom-link">PIVOT</a> Science team to better understand the geographic barriers to accessing healthcare at community sites in the Ifanadiana district (see figures below). The estimates provided in this application are based on participatory mapping of over 100,000 buildings connected by a 20,000km network of paths, carried out on <a href="https://www.openstreetmap.org/" target="_blank" class="custom-link">OpenStreetMap</a> in 2018/2019 in collaboration with <a href="https://www.hotosm.org/" target="_blank" class="custom-link">HOT</a>. It can be used by community center supervisors and communities in their planning for the placement of new sites.
+
+This application estimates the average distance between households in a fokontany and their corresponding community site. It compares the current location of the community site with two potential solutions for reducing geographic barriers within the fokontany community: (1) estimation of the optimal location so that the average distance to the community site is as short as possible, and (2) estimation of the optimal location of a second community site that could be built in addition to the current community site. The definitions are above:
+
+<b>Current distance:</b> Average distance between all households in a fokontany and their corresponding community site, as it currently exists.
+
+<b>Distance to the single optimal site:</b> Estimated distance if the current site were replaced by a site with an optimal location within the fokontany that minimizes the average distance of households to the site. This optimal location must always be within a residential area of ​​the fokontany.
+
+<b>Distance to a second optimal site:</b> Estimated distance if a second site were built in the fokontany in addition to the current community site, to minimize the average household distance to both sites.
+
+Detailed information on the methodology used to obtain these estimates, as well as the impact of geographic barriers on community use, is available in the article by <a href="https://doi.org/10.1371/journal.pgph.0001028" target="_blank" class="custom-link">Evans M et al. (2022)</a>
+<span>
+</p>
+<br>
+<!-- Images section -->
+<div class="image-row">
+  <img src="img/imageSite1.png" class="footer-image" />
+  <img src="img/imageSite2.jpg" class="footer-image" />
+</div>
+
+<!-- Icons section -->
+<div class="icon-row">
+  <img src="img/logoPivot.png" class="footer-icon" />
+  <img src="img/logoIRD.png" class="footer-icon" />
+</div>
+<br><br>

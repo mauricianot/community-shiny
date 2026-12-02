@@ -1,0 +1,406 @@
+/* =========================================================
+   GLOBAL LAYOUT
+========================================================= */
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+/* Bottom section */
+.sidebar-bottom {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    text-align: right;
+    z-index: 1000;
+}
+
+.author {
+    display: none;
+    margin-top: 10px;
+    padding: 8px;
+    font-size: 11px;
+    color: #ddd;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+
+.author-link {
+    color: #3c8dbc;
+    text-decoration: none;
+}
+
+.author-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.logo {
+  height: 40px;
+}
+
+.header-right {
+  margin-right: 20px;
+  margin-top: 4px;
+}
+
+.header-logo {
+  height: 40px;
+  margin-left: 10px;
+}
+
+/* =========================================================
+   SIDEBAR MENU
+========================================================= */
+
+.menu-item {
+  margin-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.menu-header {
+  padding: 10px 8px;
+
+  color: #ecf0f5;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+.menu-header:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================================
+   MENU ICONS
+========================================================= */
+
+.menu-icon_left {
+  width: 22px;
+  height: 22px;
+
+  margin-right: 8px;
+
+  vertical-align: middle;
+}
+
+.menu-icon {
+  width: 14px;
+  height: 14px;
+
+  float: right;
+
+  margin-top: 3px;
+
+  opacity: 0.8;
+}
+
+.submenu-icon {
+  width: 14px;
+  height: 14px;
+
+  margin-right: 8px;
+
+  vertical-align: middle;
+}
+
+/* =========================================================
+   SUBMENUS
+========================================================= */
+
+.submenu-container {
+  display: none;
+  background-color: #1f2a30;
+}
+
+.menu-item.open .submenu-container {
+  display: block;
+}
+
+.submenu {
+  padding: 8px 12px;
+
+  font-size: 13px;
+  color: #cfd8dc;
+
+  cursor: pointer;
+}
+
+.submenu:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.submenu.active {
+  background-color: rgba(0, 123, 255, 0.2);
+  color: #fff;
+}
+
+/* =========================================================
+   STATUS ICONS
+========================================================= */
+
+.submenu-version-icon-1,
+.submenu-version-icon-2 {
+  float: right;
+
+  margin-top: 2px;
+
+  font-size: 11px;
+  color: #95a5a6;
+}
+
+.submenu-version-icon-1:hover,
+.submenu-version-icon-2:hover {
+  color: rgb(36, 206, 36);
+}
+
+/* =========================================================
+   AUTHOR + INFO BUTTON
+========================================================= */
+
+.author {
+  text-align: center;
+
+  font-size: 11px;
+  font-style: italic;
+
+  color: #ccc;
+}
+
+.btn-info-custom {
+  background: transparent;
+  border: none;
+
+  color: #ecf0f5;
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+  padding: 5px;
+}
+
+.btn-info-custom:hover {
+  color: #00c0ef;
+}
+
+/* =========================================================
+   SHINY SPINNER
+========================================================= */
+
+.shiny-spinner-container {
+  text-align: center;
+}
+
+/* =========================================================
+   DATATABLE
+========================================================= */
+
+.dt-button {
+  font-size: 16px;
+  padding: 10px 15px;
+  margin-right: 10px;
+  background-color: #f0f0f0;
+  color: #3C8DBC;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.dt-button:hover {
+  background-color: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
+
+.dt-buttons {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  z-index: 9999;
+}
+
+/* =========================================================
+   LEAFLET POPUPS
+========================================================= */
+
+.leaflet-popup-tip-container {
+  display: none !important;
+}
+
+.custom-popup {
+  border-radius: 12px;
+  border: 1px solid #888;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+#popup-container {
+  width: 200px;
+  background: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.popup-header {
+  background: #2c3e50;
+  color: white;
+  padding: 4px;
+  cursor: move;
+  font-weight: bold;
+}
+
+.popup-content {
+  padding: 8px;
+}
+
+/* =========================================================
+   CUSTOM CONTROL
+========================================================= */
+
+#custom-control {
+  display: none;
+  width: 250px;
+  background: white;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 5px;
+  z-index: 9999;
+}
+
+
+
+/* =========================================================
+   CUSTOM CONTROL UI RESPONSIVE
+========================================================= */
+
+table.dataTable thead tr>.dtfc-fixed-left, table.dataTable thead tr>.dtfc-fixed-right {
+    background-color: #4499dd !important; 
+}
+
+hr{
+  margin-top: 0px !important;
+}
+
+#radioBtMapsAcRV {
+  margin-top: -10px !important;
+}
+
+div div.checkboxbs label{
+  font-weight: normal;
+}
+
+.modal-dialog{ width: 70% }
+
+#modalCheckBoxDownload .modal-dialog {
+  width: 25% !important;
+}
+
+#modalCheckBoxDownload .modal-content {
+  text-align: center;
+}
+
+#modalCheckBoxDownload .modal-footer {
+  text-align: center;
+}
+
+#okConfirmDownloadSite{
+  color: #fff;
+  background-color: #5cb85c;
+  border-color: #4cae4c;
+}
+
+.modal-body{
+  padding: 2px !important;
+}
+
+
+/* postion logo */
+.logo h3{
+  margin-top : 5px;
+}
+
+ul .menu-open {
+  display: block !important;
+}
+
+.badge {
+  font-size: 14px;
+  background-color: #00a65a;
+}
+
+.nowrap_header{
+    white-space: nowrap;
+    width:auto !important;
+}
+
+/* alignement */
+i span{
+  text-align:center;
+}
+
+#selected_language{
+  visibility: hidden;
+}
+
+p{
+  text-align: justify;
+}
+
+.text-muted{
+  text-align: justify;
+}
+
+#imgLegend img{
+  width: 100%;
+}
+
+
+/* Sidebar occupies the full viewport */
+.main-sidebar {
+  height: 100vh !important;
+  overflow: hidden !important;
+}
+
+/* Enable vertical scrolling */
+.main-sidebar .sidebar {
+  height: calc(100vh - 50px) !important;
+  overflow-y: auto !important;
+  padding-bottom: 30px;
+}
+
+/* Smooth scrolling */
+.main-sidebar .sidebar {
+  scroll-behavior: smooth;
+}
+
+/* Optional: scrollbar appearance */
+.main-sidebar .sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.main-sidebar .sidebar::-webkit-scrollbar-thumb {
+  background: #657378;
+  border-radius: 10px;
+}
+
+.main-sidebar .sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}

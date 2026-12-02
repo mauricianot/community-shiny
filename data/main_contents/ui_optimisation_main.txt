@@ -1,0 +1,65 @@
+<div class="row">
+  <div class="col-sm-12 col-md-12 col-lg-12">
+    <!-- Début de la Box Shinydashboard -->
+    <div class="box box-solid" style="width: 100%;">
+      <div class="box-body">
+        
+        <h1 class="text-center">Accès aux sites communautaires</h1>
+        <hr>
+        
+        <p>
+          Cette application a été développée conjointement par l’<a href="https://www.ird.fr/" target="_blank">IRD</a> et l'équipe de <a href="https://pivotworks.org/" target="_blank">PIVOT Science</a> pour mieux comprendre les barrières géographiques d’accès aux soins au niveau des sites communautaires dans le district d’Ifanadiana (voir figures dessous). Les estimations fournies dans cette application sont basées sur une cartographie participative de plus de 100,000 bâtiments connectés par un réseau de 20,000km de chemins, réalisée sur <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap</a> en 2018/2019 en collaboration avec <a href="https://www.hotosm.org/" target="_blank">HOT</a>. Elle peut être utilisée par les superviseurs des AC et les communautés dans leur planning de placement de nouveaux sites.
+        </p>
+        
+        <p>
+          Cette application estime la distance moyenne entres les ménages d’un Fokontany et leur site communautaire correspondant. Elle permet de comparer l’emplacement actuel du site communautaire avec deux solutions potentielles pour réduire les barrières géographiques au sein de la communauté du fokontany : (1) estimation de l’emplacement optimal pour que la distance moyenne vers le site communautaire soit la plus petite possible, et (2) estimation de l’emplacement optimal d’un deuxième site communautaire qui se pourrait être construit en plus du site communautaire actuel. Les définitions sont en-dessus :
+        </p>
+        
+        <ul>
+          <li>
+            <p><b>Distance actuelle : </b> distance moyenne entre tous les ménages d’un fokontany et leur site communautaire correspondant, tel qu’il existe actuellement.</p>
+          </li>
+          <li>
+            <p><b>Distance au site unique optimal : </b> distance estimée si le site actuel était remplacé par un site avec un emplacement optimal dans le fokontany qui minimise la distance moyenne des ménages vers le site. Cet emplacement optimal doit toujours être au sein d’une zone résidentielle du fokontany.</p>
+          </li>
+          <li>
+            <p><b>Distance à un deuxième site optimal : </b> distance estimée si un deuxième site était construit dans le fokontany en plus du site communautaire actuel, pour minimiser la distance moyenne des ménages vers les deux sites.</p>
+          </li>
+        </ul>
+        
+        <p>
+          Des informations détaillées sur la méthodologie utilisée pour obtenir ces estimations ainsi que de l’impact des barrières géographiques sur l’utilisation communautaire sont disponibles dans l’article par <a href="https://doi.org/10.1371/journal.pgph.0001028" target="_blank">Evans M et al. (2022)</a>
+        </p>
+        
+        <!-- Ligne des images illustratives -->
+        <div class="row">
+          <div class="col-sm-6">
+            <img src="img/imageSite1.png" style="width: 100%; height: auto;" title="Accès géographique aux sites de santé communautaires" alt="Image Site 1">
+          </div>
+          <div class="col-sm-6">
+            <img src="img/imageSite2.jpg" style="width: 100%; height: auto;" title="Site de santé communautaire - Ambinanivatomena" alt="Image Site 2">
+          </div>
+        </div>
+        
+        <hr>
+        
+        <!-- Ligne des logos partenaires -->
+        <div class="row">
+          <div class="col-sm-12 text-center">
+            <img src="img/logoPivot.png" style="width: 90px; height: 90px;" alt="Logo PIVOT">
+            <img src="img/logoIRD.png" style="width: 320px; height: 90px; margin: 20px;" alt="Logo IRD">
+          </div>
+        </div>
+        
+        <hr>
+        
+        <!-- Pied de page de la Box -->
+        <footer class="text-center">
+          Développé par <a href="http://mvevans89.github.io/" target="_blank">Michelle EVANS</a>
+        </footer>
+
+      </div>
+    </div>
+    <!-- Fin de la Box -->
+  </div>
+</div>

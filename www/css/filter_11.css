@@ -1,0 +1,164 @@
+/* =========================================================
+   MENU 11 - FULL HEIGHT STABLE LAYOUT (NO FLEX)
+========================================================= */
+/* Adaptation responsive pour le conteneur */
+.bloc_filtre-container {
+  max-width: 100%;
+  padding: 0px;
+}
+
+/* Alignement des boutons de marqueurs et FS */
+.fs-menu11-container {
+  background-color: #f9f9f9;
+  border: 1px solid #e3e3e3;
+  border-radius: 4px;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+/* Zone d'affichage des coordonnées */
+.overflow-y-text-output {
+  max-height: 80px;
+  overflow-y: auto;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* Ajustement flexbox des boutons d'action sur petits écrans */
+@media (max-width: 768px) {
+  .action-buttons-container {
+    flex-direction: column;
+  }
+}
+
+
+/* MAIN CONTAINER */
+.menu11-container {
+  height: calc(100vh - 50px);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* FORCE FULL HEIGHT STRUCTURE */
+.menu11-container .row,
+.menu11-container .col-sm-4,
+.menu11-container .col-sm-8 {
+  height: 100%;
+}
+
+/* =========================================================
+   LEFT SIDE (FILTER)
+========================================================= */
+/* =========================================================
+   MENU 11 LEFT FIX (SCROLL WORKING)
+========================================================= */
+
+/* column wrapper */
+.menu11-left {
+  height: calc(100vh - 10px);
+  padding: 5px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* shinydashboard box wrapper */
+.menu11-filter-box {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: block;
+}
+
+/* INNER SCROLL ONLY HERE */
+.menu11-filter {
+  height: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+/* force uiOutput to not break layout */
+#bloc_filtre {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: block;
+}
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.menu11-right {
+  height: 100%;
+  padding: 5px;
+}
+
+/* =========================================================
+   MAP (75%)
+========================================================= */
+
+.menu11-map-box {
+  height: 75%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Leaflet MUST fill container */
+.menu11-map,
+.menu11-map .leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* =========================================================
+   EXPORT (25%)
+========================================================= */
+
+.menu11-export-box {
+  height: 25%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* scroll only if content exceeds */
+.menu11-export {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   MENU 11 BUTTONS
+========================================= */
+
+.submenu-button {
+  margin-top: 10px;
+  width: 100%;
+  height: 45px;
+  clear: both;
+  overflow: hidden;
+}
+
+
+/* All buttons on the same line */
+.submenu-button .btn-action {
+  width: 31%;
+  float: left;
+  margin-right: 2%;
+}
+
+/* Remove margin on the last button */
+.submenu-button .btn-action:last-child {
+  margin-right: 0;
+}

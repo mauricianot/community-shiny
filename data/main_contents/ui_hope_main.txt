@@ -1,0 +1,33 @@
+<h2 class="intro-title">Tableau de bord I-HOPE</h2>
+
+<p class="intro-p">Le tableau de bord I-HOPE a été développé conjointement par <a href="https://www.pivotworks.org/" target="_blank" class="custom-link">PIVOT</a>  , <a href="https://www.ird.fr/" target="_blank" class="custom-link">IRD</a> , <a href="https://hms.harvard.edu/" target="_blank" class="custom-link">HMS</a>  et <a href="https://www.instat.mg/" target="_blank" class="custom-link">INSTAT</a>  dans le cadre de l'étude de <a href="https://academic.oup.com/ije/article/47/5/1394/5043125?login=false" target="_blank" class="custom-link">cohorte «I-HOPE: Ifanadiana Health Outcomes and Prosperity longitudinal Evaluation», </a> qui vise à comprendre l'impact d'une intervention de renforcement du système de santé (RSS) mise en œuvre en partenariat entre le ministère de la Santé et PIVOT dans le district d'Ifanadiana. La cohorte se compose d'un échantillon représentatif du district de 1 600 ménages répartis dans 80 grappes géographiques, suivi tous les 2 ans. L'enquête est réalisée par l'Institut national de statistique de Madagascar. Les questionnaires et les estimations des indicateurs sont basés sur des méthodes des Enquête Démographiques et de Santé. Une explication plus détaillée de l'intervention, des méthodes et des résultats présentés dans ce tableau de bord est disponible dans l'article par Garchitorena et al. (2020).
+
+Pour chaque indicateur, plusieurs visualisations sont disponibles via le tableau de bord I-HOPE (voir ci-dessous). Pour chaque visualisation, un tableau avec les données correspondantes est disponible en téléchargement.
+
+    <b> Résultats pour le district d'Ifanadiana dans son ensemble, par zone d'intervention * et par commune. </b>C’est la moyenne pour chaque année en utilisant les informations de tous les répondants vivant dans les ménages de la zone correspondante. Nous incluons des intervalles de confiance à 95% pour montrer l'incertitude autour de ces estimations. Plus les données sont désagrégées, plus la taille de l'échantillon dont nous disposions pour estimer les résultats est petite, ce qui explique pourquoi les intervalles de confiance deviennent plus larges. Si l'intervention de RSS est efficace, les indicateurs s'améliorent (augmentation de la couverture, diminution des maladies) davantage dans la zone d'intervention que dans le reste du district d'Ifanadiana.
+
+     <em> * Veuillez noter que la zone d'intervention a été défini comme les communes où les programmes de RSS sont mis en œuvre depuis 2014 (Ranomafana, Kelilalina, Ifanadiana et Tsaratanana). Les communes qui ont rejoint le bassin versant à partir de 2017 sont représentées comme hors de la zone d’intervention.  <em> 
+
+     <b>Inégalités économiques et géographiques.</b> Ceux-ci montrent des changements d'indicateurs pour différents groupes de la population. Pour évaluer les inégalités économiques, nous avons estimé la richesse des ménages en fonction de leurs biens et des conditions de logement, et nous les avons classés des plus pauvres aux plus riches. Pour évaluer les inégalités géographiques, nous avons estimé la distance des ménages au centre de santé le plus proche et nous les avons classés du plus éloigné au moins éloigné. Les inégalités sont illustrées par les tendances par groupe et le calcul des inégalités absolues et relatives. Le but d'une intervention de RSS est d'augmenter la couverture des soins globale tout en réduisant la différence entre les groupes les plus aisés et les plus défavorisés. Une réduction des inégalités économiques et géographiques dans le temps est donc souhaitable. Pour interpréter les changements dans les inégalités absolues et relatives, considérons l'exemple suivant dans la figure ci-dessous.
+
+    Au départ (2014), le groupe le plus pauvre a une couverture de 10%, contre 30% pour le groupe le plus riche. En termes relatifs, cela signifie que la couverture dans le groupe le plus riche est 3 fois plus élevée que dans le groupe le plus pauvre. La différence absolue entre les deux groupes est de 20%. Si la couverture dans le groupe le plus riche est passée à 60% en 2018, cela signifie qu'elle a augmenté de 30%, mais cela signifie aussi qu'elle a doublé par rapport à 2014. Pour maintenir le même niveau d'inégalités relatives qu'en 2014, la couverture dans le groupe le plus pauvre devrait doubler (de 10 à 20%). Pour maintenir le même niveau d'inégalités absolues qu'en 2014, il faudrait qu'elle augmente d'autant que pour le groupe le plus riche, soit 30% (de 10 à 40%). Afin de réduire les inégalités, les augmentations dans le groupe le plus pauvre devraient être plus importantes que celles décrites ci-dessus.
+
+    Plus d’informations sur l'estimation et l'interprétation des inégalités dans la couverture des soins sont disponibles dans un article dédié de Barros et Vitora (2013).
+
+     <b>Distribution géographique.</b> Ceci montre une carte interactive du district d'Ifanadiana avec la distribution spatiale de chaque indicateur. Nous avons utilisé les valeurs moyennes des 80 grappes géographiques (20 ménages par grappe) et interpolé les valeurs pour faciliter la visualisation des tendances spatiales (voir exemple dessous). Les indicateurs avec très peu d'observations (moins de 300) ne sont pas présentés en raison de la forte incertitude qui leur est associée.
+</p>
+<br>
+<!-- Images section -->
+<div class="image-row">
+  <img src="img/Inequality-explanation-fr.jpeg" class="footer-image" />
+  <img src="img/Map-explanation_modified-fr.jpeg" class="footer-image" />
+</div>
+
+<!-- Icons section -->
+<div class="icon-row">
+  <img src="img/logoPivot.png" class="footer-icon" />
+  <img src="img/logoIRD.png" class="footer-icon" />
+  <img src="img/logoHarvard.svg" class="footer-icon" />
+  <img src="img/logoINSTAT.png" class="footer-icon" />
+</div>
+<br><br>

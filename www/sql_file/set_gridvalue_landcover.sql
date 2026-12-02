@@ -1,0 +1,16 @@
+UPDATE sol.landcover set gridvalue = 5 WHERE nature = 'bare_rock';
+UPDATE sol.landcover set gridvalue = 4 WHERE nature = 'beach';
+UPDATE sol.landcover set gridvalue = 3 WHERE nature = 'earth_bank';
+UPDATE sol.landcover set gridvalue = 4 WHERE nature = 'farmland';
+UPDATE sol.landcover set gridvalue = 4 WHERE nature = 'farmyard';
+UPDATE sol.landcover set gridvalue = 3 WHERE nature = 'forest';
+UPDATE sol.landcover set gridvalue = 2 WHERE nature = 'grass';
+UPDATE sol.landcover set gridvalue = 2 WHERE nature = 'grassland';
+UPDATE sol.landcover set gridvalue = 1 WHERE nature = 'residential';
+UPDATE sol.landcover set gridvalue = 5 WHERE nature = 'rock';
+UPDATE sol.landcover set gridvalue = 4 WHERE nature = 'sand';
+UPDATE sol.landcover set gridvalue = 4 WHERE nature = 'scrub';
+UPDATE sol.landcover set gridvalue = 5 WHERE nature = 'stone';
+UPDATE sol.landcover set gridvalue = 6 WHERE nature = 'water';
+UPDATE sol.landcover set gridvalue = 6 WHERE nature = 'wetland';
+UPDATE sol.landcover set gridvalue = 3 WHERE nature = 'wood';

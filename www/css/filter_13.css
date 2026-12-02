@@ -1,0 +1,138 @@
+/* ---- for menu_13 ----*/
+
+.bloc_filtre_13_up {
+  width: 100%;
+  height: 45%;
+  margin-top: -10px;
+}
+
+.bloc_filtre_13_down {
+  width: 100%;
+  height: 44%;
+  padding: 5px;
+  overflow-y: auto;
+}
+
+/* ==================================================
+   GLOBAL CONTAINER
+================================================== */
+
+.bloc_filtre-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* ==================================================
+   ROWS
+================================================== */
+
+#menu_13_zone_filter_init,
+#menu_13_zone_filter_up,
+#menu_13_zone_filter_down {
+    width: 100%;
+    height: 70px;
+    clear: both;
+    margin-bottom: 10px;
+}
+
+/* ==================================================
+   LEFT BLOCKS
+================================================== */
+
+#menu_13_bloc-district,
+#menu_13_zone_info_geo,
+#menu_13_bloc-limite_admin {
+    width: 40%;
+    float: left;
+}
+
+/* ==================================================
+   RIGHT BLOCKS
+================================================== */
+
+#menu_13_bloc-typefs,
+#menu_13_bloc-precipitation,
+#menu_13_bloc-list_admin {
+    width: 40%;
+    float: right;
+}
+
+/* ==================================================
+   SELECTINPUT FULL WIDTH
+================================================== */
+
+#menu_13_bloc-district .form-group,
+#menu_13_bloc-typefs .form-group,
+#menu_13_zone_info_geo .form-group,
+#menu_13_bloc-precipitation .form-group,
+#menu_13_bloc-limite_admin .form-group,
+#menu_13_bloc-list_admin .form-group {
+    width: 100%;
+}
+
+#menu_13_bloc-district select,
+#menu_13_bloc-typefs select,
+#menu_13_zone_info_geo select,
+#menu_13_bloc-precipitation select,
+#menu_13_bloc-limite_admin select,
+#menu_13_bloc-list_admin select {
+    width: 100%;
+}
+
+/* ==================================================
+   BUTTON ZONE
+================================================== */
+
+/* =========================================
+   BUTTON AREA
+========================================= */
+
+#menu_13_zone_filter_button {
+    width: 100%;
+    height: 50px;
+    clear: both;
+    margin-top: 15px;
+}
+
+/* Nettoyer */
+
+.menu_13_btn_left {
+    width: 30%;
+    float: left;
+}
+
+/* Download buttons container */
+
+.menu_13_download_zone {
+    width: 40%;
+    float: left;
+}
+
+.menu_13_download_csv {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+
+.menu_13_download_tif {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+
+/* Afficher */
+
+.menu_13_btn_right {
+    width: 30%;
+    float: right;
+    text-align: right;
+}
+
+/* Make buttons fill their blocks */
+
+.menu_13_btn_left .btn,
+.menu_13_btn_right .btn,
+.menu_13_download_csv .btn,
+.menu_13_download_tif .btn {
+    width: 95%;
+}

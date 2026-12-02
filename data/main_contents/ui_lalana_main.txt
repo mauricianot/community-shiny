@@ -1,0 +1,119 @@
+<div class="row">
+  <div class="col-md-12">
+    <div id="about" class="box">
+
+      <h1 class="text-center">Bienvenue sur LALANA!</h1>
+
+      <hr>
+
+      <p>
+        Cette application a été développée dans le cadre du projet
+        « Populations enclavées et paludisme (MRP) : mise à l’échelle d’outils pour la modélisation
+        de l’accessibilité géographique à petites échelles dans le sud-est de Madagascar »
+        mis en place conjointement par l'
+        <a href="https://www.pasteur.mg/" target="_blank">IPM</a>,
+        l'
+        <a href="https://www.ird.fr/" target="_blank">IRD</a>
+        et l'équipe de
+        <a href="https://pivotworks.org/" target="_blank">PIVOT Science</a>
+        et financé par
+        <a href="https://www.pmi.gov/" target="_blank">USAID-PMI</a>.
+        Elle a pour but de renforcer la capacité des programmes de santé primaire et communautaire
+        à fournir des soins aux populations enclavées dans les districts d’Ifanadiana,
+        Manakara, Vohipeno et Farafangana.
+        Les estimations fournies dans cette application sont basées sur une cartographie participative
+        de plus de 500 000 bâtiments connectés par un réseau de plus de 70 000 km de chemins,
+        réalisée sur
+        <a href="https://www.openstreetmap.org/" target="_blank">OpenStreetMap</a>
+        en 2018/2019 pour Ifanadiana et 2021/2022 pour les autres districts.
+      </p>
+
+      <p><strong>Plusieurs fonctionnalités sont disponibles :</strong></p>
+
+      <ul>
+        <li>
+          <p>
+            <b>Estimation d’itinéraires :</b>
+            permet de calculer le chemin le plus court entre deux points du district d’Ifanadiana
+            (structure de soins ou village), avec des informations précises sur la distance et le temps
+            de trajet selon la géographie du district et les conditions climatiques.
+            Ces itinéraires peuvent être sauvegardés en format PDF, Word ou HTML pour utilisation
+            ultérieure lors des missions sur le terrain.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <b>Filtre géographique :</b>
+            permet d’identifier les ménages et zones résidentielles qui sont à une distance choisie
+            ou un temps de trajet donné des structures de soins de santé primaire
+            (site communautaire ou centre de santé).
+            Ces ménages sont identifiés à la fois sous forme de tableau et sur une carte dynamique.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            <b>Distribution :</b>
+            montre sur une carte la distribution géographique de l’accès aux centres de santé
+            et sites communautaires pour la population du district d’Ifanadiana
+            (distance et temps de trajet).
+            Cet outil permet de visualiser les zones du district les plus vulnérables en termes
+            d’accessibilité géographique.
+            Il permet également à l’utilisateur de connaître avec précision la proportion
+            de la population ayant un bon ou mauvais accès géographique aux soins
+            dans chaque commune et fokontany du district.
+          </p>
+        </li>
+      </ul>
+
+      <p>
+        Pour obtenir plus d'informations sur l'utilisation des applications
+        LALANA, OSMAnd et QuickOSM, veuillez télécharger le guide d'utilisation
+        en cliquant sur ce
+        <a href="users_guide_mrp.pdf" target="_blank" download>
+          LIEN
+        </a>.
+      </p>
+
+      <div class="row text-center">
+
+        <div class="col-md-4">
+          <img
+            src="img/img_apropos1.png"
+            alt="Planet Wheeler Visitez le site communautaire Ambalapaiso Nord (Kelilalina)"
+            title="Planet Wheeler Visitez le site communautaire Ambalapaiso Nord (Kelilalina)"
+            style="width:100%; padding:2px;"
+          >
+        </div>
+
+        <div class="col-md-4">
+          <img
+            src="img/img_apropos2.png"
+            alt="Visite du site communautaire avec Peter Harris"
+            title="Visite du site communautaire avec Peter Harris"
+            style="width:100%; padding:2px;"
+          >
+        </div>
+        
+        <div class="col-md-4">
+          <img
+            src="img/img_apropos3.png"
+            alt="Institut Pasteur Visitez les ménages"
+            title="Institut Pasteur Visitez les ménages"
+            style="width:100%; padding:2px;"
+          >
+        </div>
+        
+      </div>
+
+      <hr>
+
+      <div class="text-center">
+        <img src="img/logoPivot.png" alt="PIVOT" style="width:90px; height:90px; margin:10px;">
+        <img src="img/logoIRD.png" alt="IRD" style="width:320px; height:90px; margin:10px;">
+      </div>
+
+    </div>
+  </div>
+</div>

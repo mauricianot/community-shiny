@@ -1,0 +1,30 @@
+<h2 class="intro-title">COMMUNITY RESOURCE PLANNING</h2>
+
+<p class="intro-p">
+This application was jointly developed by <a href="https://www.ird.fr/" target="_blank" class="custom-link">IRD</a> and <a href="https://www.pivotworks.org/" target="_blank" class="custom-link">PIVOT</a> as part of the "SMALLER: Local Malaria Surveillance and Control Using e-Health Platforms" project (National Research Agency) to improve the implementation of community programs in the Ifanadiana district. It is based on geographic optimization algorithms and participatory mapping of more than 100,000 buildings connected by a network of 20,000km of paths in the Ifanadiana district, carried out on OpenStreetMap in 2018/2019 in collaboration with the Humanitarian <a href="https://www.openstreetmap.org/" target="_blank" class="custom-link">OpenStreetMap</a> Team (<a href="https://www.hotosm.org/" target="_blank" class="custom-link">HOT</a>). It allows for the advance estimation of necessary resources and the planning of optimal routes to implement community activities requiring door-to-door visits, such as during mass distribution campaigns or proactive care programs. These schedules can be saved in PDF, GPX and CSV formats for later use during field missions. More information on mapping is available at <a href="https://ij-healthgeographics.biomedcentral.com/articles/10.1186/s12942-020-00220-6" target="_blank" class="custom-link">Ihantamalala FA et al. (2020).</a>, and detailed explanations of the algorithm used, analyses, and results presented in this tool are available at Randriamihaja et al. (2024).
+
+The features available in this application are as follows:
+
+<span>
+<b>Mass censuses and distribution campaigns:</b> Guides the planning and implementation of interventions that require visiting all buildings in a given intervention area, such as during censuses and mass distribution campaigns (e.g., distribution of mosquito nets, chemoprophylaxis, vaccination campaigns, etc.). This feature provides precise and detailed information for each Fokontany on the number of person-days required to complete the survey, and provides optimal routes and buildings to be visited by each team per day. It is possible to simulate multiple situations by adjusting the parameters according to the specific needs of the campaign or the assumptions of the operational teams, varying the number of available staff to be assigned per Fokontany, the percentage of inhabited buildings, and the visiting time for each building type (inhabited or uninhabited).
+
+<b>Home-based care (proactive community care):</b> This feature guides the planning and implementation of interventions that require individual visits to inhabited households in a given intervention area, such as during proactive community health programs. This feature provides precise and detailed information for each Fokontany on the number of person-days required to complete the survey, and provides optimal routes and households to be visited by each community worker per day. It is possible to simulate several situations by adjusting the parameters according to the specific needs of the program or the assumptions of the operational teams, varying the number of visits to be made per month, the percentage of inhabited households, and the duration of household visits based on whether or not they have sick patients. The default distribution of inhabited and uninhabited households is random to allow for early resource estimation; following a census of the area, this distribution can be modified with field data to provide the optimal routes to be taken by community agents.
+
+<b>Personalized Home Visits:</b> Guides the planning and implementation of various activities that require door-to-door visits to a specific subset of households (e.g., field missions, epidemic investigations, patient follow-up, etc.), by specifying the households to be visited in the application. This feature provides precise information on the optimal routes to take based on the specific locations to be visited door-to-door.
+</span>
+</p>
+<br>
+<!-- Images section -->
+<div class="image-row">
+  <img src="img/census.png" class="footer-image" />
+  <img src="img/proccm.png" class="footer-image" />
+  <img src="img/img_apropos3.png" class="footer-image" />
+</div>
+
+<!-- Icons section -->
+<div class="icon-row">
+  <img src="img/logoPivot.png" class="footer-icon" />
+  <img src="img/logoIRD.png" class="footer-icon" />
+</div>
+<br><br>
+
