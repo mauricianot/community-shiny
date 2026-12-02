@@ -1,6 +1,6 @@
 # ----================== variables =============
 # osrm API
-osrm_url <- "http://127.0.0.1:5050/route/v1/driving/"
+osrm_url <- "http://osrm-routed:5000/route/v1/driving/"
 osrm_args <- "?skip_waypoints=true&geometries=geojson"
 
 rvMarkers <- reactiveValues(
