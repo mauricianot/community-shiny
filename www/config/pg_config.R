@@ -1,7 +1,7 @@
 db_config <- list(
-  host = "localhost",
+  host = "postgis_db",
   port = 5432,
-  dbname = "research",
-  user = "postgres",  
-  password = "mauricianotch"
+  dbname = "lalana",
+  user = "shiny",  
+  password = "sh1nY@pp"
 )
